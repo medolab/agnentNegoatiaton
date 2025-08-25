@@ -31,7 +31,7 @@ Three agents negotiate the price of a **Harry Potter trading card** until they e
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+clone the repository
 cd agentNegotiation
 ```
 
@@ -78,14 +78,6 @@ openai
 python-dotenv
 requests
 ```
-
-(Optional: generate via `pip freeze > requirements.txt` after installing packages.)
-
-## Security
-
-* `.env` contains your private API key. Do **not** share or push it.
-* `.gitignore` excludes `.env` and `venv/`.
-
 ## License
 
 MIT License. Free to use and modify.
